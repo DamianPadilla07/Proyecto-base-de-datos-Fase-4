@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jugadores</title>
+</head>
+<body>
+
+<h1>Lista de Jugadores</h1>
+
+<table border="1">
+    <tr>
+        <th>Nombres</th>
+        <th>Apellidos</th>
+        <th>Nickname</th>
+        <th>País</th>
+    </tr>
+
+    {% for jugador in jugadores %}
+    <tr>
+        <td>{{ jugador[0] }}</td>
+        <td>{{ jugador[1] }}</td>
+        <td>{{ jugador[2] }}</td>
+        <td>{{ jugador[3] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<br>
+<a href="/">Volver al inicio</a>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Torneos</title>
+</head>
+<body>
+
+<h1>Lista de Torneos</h1>
+
+<table border="1">
+
+<tr>
+    <th>Torneo</th>
+    <th>Videojuego</th>
+    <th>Premio</th>
+    <th>Estado</th>
+</tr>
+
+{% for torneo in torneos %}
+
+<tr>
+    <td>{{ torneo[0] }}</td>
+    <td>{{ torneo[1] }}</td>
+    <td>{{ torneo[2] }}</td>
+    <td>{{ torneo[3] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">Volver al inicio</a>
+
+</body>
+</html>
